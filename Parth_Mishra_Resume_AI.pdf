@@ -1,638 +1,195 @@
 %PDF-1.4
-%âãÏÓ
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/Producer (pypdf)
+/F1 2 0 R /F2 3 0 R
 >>
 endobj
 2 0 obj
 <<
-/Type /Pages
-/Count 1
-/Kids [ 4 0 R ]
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
 >>
 endobj
 3 0 obj
 <<
-/Type /Catalog
-/Pages 2 0 R
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
 >>
 endobj
 4 0 obj
 <<
-/Annots [ 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R ]
-/Contents 19 0 R
-/MediaBox [ 0 0 595.2756 841.8898 ]
-/Resources <<
-/Font 20 0 R
-/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
-/Parent 2 0 R
+/A <<
+/S /URI /Type /Action /URI (mailto:parthmishra9942@gmail.com)
+>> /Border [ 0 0 0 ] /Rect [ 376.9818 771.8698 502.4922 783.3898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 5 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057linkedin\056com\057in\057parth\055mishra\055cse)
->>
-/Border [ 0 0 0 ]
-/Rect [ 120.3747 755.7726 256.3791 767.1126 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://linkedin.com/in/parth-mishra-cse)
+>> /Border [ 0 0 0 ] /Rect [ 60.1962 759.8698 198.3594 771.3898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 6 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057parthmishra9942)
->>
-/Border [ 0 0 0 ]
-/Rect [ 264.0903 755.7726 383.8407 767.1126 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/parthmishra9942)
+>> /Border [ 0 0 0 ] /Rect [ 206.193 759.8698 327.8442 771.3898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 7 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057ai\055portfolio\055beige\055xi\056vercel\056app)
->>
-/Border [ 0 0 0 ]
-/Rect [ 391.5519 755.7726 426.2145 767.1126 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://parthh.runs-on.dev/)
+>> /Border [ 0 0 0 ] /Rect [ 335.6778 759.8698 416.2506 771.3898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 8 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057leetcode\056com\057u\057parth213g)
->>
-/Border [ 0 0 0 ]
-/Rect [ 433.9257 755.7726 474.9009 767.1126 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://leetcode.com/u/parth213g)
+>> /Border [ 0 0 0 ] /Rect [ 424.0842 759.8698 535.0794 771.3898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 9 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057parthmishra9942\057vectordb\055python)
->>
-/Border [ 0 0 0 ]
-/Rect [ 378.9211 553.7726 408.3295 565.1126 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/parthmishra9942/eve-diagnostic-booking)
+>> /Border [ 0 0 0 ] /Rect [ 479.968 563.0698 509.8432 574.5898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057ai\055portfolio\055beige\055xi\056vercel\056app)
->>
-/Border [ 0 0 0 ]
-/Rect [ 334.2982 491.6726 351.6295 503.0126 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/parthmishra9942/vectordb-python)
+>> /Border [ 0 0 0 ] /Rect [ 356.1472 499.5698 386.0224 511.0898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 11 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057parthmishra9942\057ai\055portfolio)
->>
-/Border [ 0 0 0 ]
-/Rect [ 359.3407 491.6726 388.7491 503.0126 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/parthmishra9942/my-job-search)
+>> /Border [ 0 0 0 ] /Rect [ 440.4352 436.0698 470.3104 447.5898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 12 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057parthmishra9942\057eve\055diagnostic\055booking)
->>
-/Border [ 0 0 0 ]
-/Rect [ 526.5584 429.5726 555.304 440.9126 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://ai-portfolio-beige-xi.vercel.app)
+>> /Border [ 0 0 0 ] /Rect [ 344.9536 384.5698 362.56 396.0898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 13 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057parthmishra9942\057Ai\055Meal\055Tracker)
->>
-/Border [ 0 0 0 ]
-/Rect [ 398.407 379.8726 427.8154 391.2126 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/parthmishra9942/ai-portfolio)
+>> /Border [ 0 0 0 ] /Rect [ 370.3936 384.5698 400.2688 396.0898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 14 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057parthmishra9942\057PWP\137jobhunt)
->>
-/Border [ 0 0 0 ]
-/Rect [ 338.4845 341.7226 367.8929 353.0626 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/parthmishra9942/Ai-Meal-Tracker)
+>> /Border [ 0 0 0 ] /Rect [ 319.9072 345.0698 349.7824 356.5898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 15 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057certificates\056cs50\056io\0573e7e245a\0555d02\0554e80\055ac1f\055375fd52c3581\056pdf\077size\075letter)
->>
-/Border [ 0 0 0 ]
-/Rect [ 473.8836 123.5726 545.3256 134.9126 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://certificates.cs50.io/3e7e245a-5d02-4e80-ac1f-375fd52c3581.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 447.234 124.2698 519.81 135.7898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 16 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057catalog\055education\056oracle\056com\057pls\057certview\057sharebadge\077id\075139B1C4B805029402F7535640EC030111CB9054492D7F7A58B681DE8C377AC8C)
->>
-/Border [ 0 0 0 ]
-/Rect [ 415.9929 111.1726 537.8601 122.5126 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://catalog-education.oracle.com/ords/certview/sharebadge?id=139B1C4B805029402F7535640EC030111CB9054492D7F7A58B681DE8C377AC8C)
+>> /Border [ 0 0 0 ] /Rect [ 410.7348 112.2698 435.2724 123.7898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 17 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057www\056coursera\056org\057account\057accomplishments\057verify\057G1Q6ZYPKPWP4)
->>
-/Border [ 0 0 0 ]
-/Rect [ 414.4053 98.7726 520.491 110.1126 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://www.coursera.org/account/accomplishments/verify/G1Q6ZYPKPWP4)
+>> /Border [ 0 0 0 ] /Rect [ 413.9316 100.2698 521.7012 111.7898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 18 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057parthmishra9942\057DsaFromScratch)
->>
-/Border [ 0 0 0 ]
-/Rect [ 95.1378 30.2726 124.5462 41.6126 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/parthmishra9942/DsaFromScratch)
+>> /Border [ 0 0 0 ] /Rect [ 217.08 31.16976 413.4096 42.68976 ] /Subtype /Link /Type /Annot
 >>
 endobj
 19 0 obj
 <<
-/Length 13251
->>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-1 0 0 1 40.01575 791.2126 cm
-q
-.066667 .066667 .066667 rg
-BT 1 0 0 1 0 3 Tm /F2 19 Tf 22 TL 200.0805 0 Td (Parth Mishra) Tj T* -200.0805 0 Td ET
-Q
-Q
-q
-1 0 0 1 40.01575 778.7626 cm
-q
-BT 1 0 0 1 0 2 Tm 133.058 0 Td 12.45 TL /F2 10.45 Tf .121569 .227451 .372549 rg (AI Engineer | Python Backend & LLM Applications) Tj T* -133.058 0 Td ET
-Q
-Q
-q
-1 0 0 1 40.01575 767.1126 cm
-q
-BT 1 0 0 1 0 2.2 Tm 59.56895 0 Td 11.65 TL /F1 9.45 Tf .066667 .066667 .066667 rg (Bhopal, India \(Open to Pan-India & Remote\) | +91-7985982208 | parthmishra9942@gmail.com) Tj T* -59.56895 0 Td ET
-Q
-Q
-q
-1 0 0 1 40.01575 755.4626 cm
-q
-BT 1 0 0 1 0 2.2 Tm 80.35895 0 Td 11.65 TL /F1 9.45 Tf .121569 .227451 .372549 rg (linkedin.com/in/parth-mishra-cse) Tj .066667 .066667 .066667 rg ( | ) Tj .121569 .227451 .372549 rg (github.com/parthmishra9942) Tj .066667 .066667 .066667 rg ( | ) Tj .121569 .227451 .372549 rg (Portfolio) Tj .066667 .066667 .066667 rg ( | ) Tj .121569 .227451 .372549 rg (LeetCode) Tj T* -80.35895 0 Td ET
-Q
-Q
-q
-1 0 0 1 40.01575 737.9626 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (SUMMARY) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 736.3626 cm
-q
-.6 w
-1 J
-.121569 .227451 .372549 RG
-n 0 0 m 515.2441 0 l S
-Q
-Q
-q
-1 0 0 1 40.01575 700.2126 cm
-q
-.066667 .066667 .066667 rg
-BT 1 0 0 1 0 25.2 Tm /F1 9.45 Tf 11.55 TL (Final-year B.Tech CSE \(AI/ML\) student who builds LLM apps and Python backends. Wrote a vector database from scratch) Tj T* (\(HNSW, 38x faster than brute force\) with a local RAG pipeline. Also shipped a streaming Groq recruiter assistant with rate) Tj T* (limits, and a Claude meal tracker that returns structured JSON. Looking for AI Engineer and SDE Intern roles.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 682.7126 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (TECHNICAL SKILLS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 681.1126 cm
-q
-.6 w
-1 J
-.121569 .227451 .372549 RG
-n 0 0 m 515.2441 0 l S
-Q
-Q
-q
-1 0 0 1 40.01575 668.0626 cm
-q
-BT 1 0 0 1 0 2.1 Tm 11.55 TL /F2 9.45 Tf .066667 .066667 .066667 rg (Languages:) Tj /F1 9.45 Tf ( Python, C++, JavaScript \(ES6+\), TypeScript, SQL) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 644.9626 cm
-q
-BT 1 0 0 1 0 13.65 Tm 11.55 TL /F2 9.45 Tf .066667 .066667 .066667 rg (LLM & AI:) Tj /F1 9.45 Tf ( Claude API \(Anthropic\), Groq API, Ollama, Prompt Engineering, Structured JSON Outputs, RAG Pipelines,) Tj T* (Embeddings \(nomic-embed-text\), Vector Search \(HNSW, KD-Tree\), Streaming Inference, NumPy, Scikit-Learn) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 621.8626 cm
-q
-BT 1 0 0 1 0 13.65 Tm 11.55 TL /F2 9.45 Tf .066667 .066667 .066667 rg (Backend & APIs:) Tj /F1 9.45 Tf ( FastAPI, Flask, Pydantic, Node.js, Express.js, REST APIs, Asynchronous Programming, Rate Limiting) Tj T* (\(slowapi\), JWT Authentication) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 610.3126 cm
-q
-BT 1 0 0 1 0 2.1 Tm 11.55 TL /F2 9.45 Tf .066667 .066667 .066667 rg (Data & DevOps:) Tj /F1 9.45 Tf ( PostgreSQL, MySQL, Docker, Git, GitHub, Linux/Unix Shell, Render, Vercel, Pytest) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 598.7626 cm
-q
-BT 1 0 0 1 0 2.1 Tm 11.55 TL /F2 9.45 Tf .066667 .066667 .066667 rg (Frontend:) Tj /F1 9.45 Tf ( React, Vite, React Native, HTML5, CSS3) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 587.2126 cm
-q
-BT 1 0 0 1 0 2.1 Tm 11.55 TL /F2 9.45 Tf .066667 .066667 .066667 rg (In Progress:) Tj /F1 9.45 Tf ( LangGraph, Model Context Protocol \(MCP\), FAISS/ChromaDB benchmarking, LLM-as-a-Judge eval suite) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 569.7126 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (PROJECTS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 568.1126 cm
-q
-.6 w
-1 J
-.121569 .227451 .372549 RG
-n 0 0 m 515.2441 0 l S
-Q
-Q
-q
-1 0 0 1 40.01575 553.5626 cm
-q
-BT 1 0 0 1 0 2.1 Tm 11.55 TL /F2 9.45 Tf .066667 .066667 .066667 rg (VectorDB: Vector Database & RAG Pipeline) Tj /F1 9.45 Tf ( ) Tj .266667 .266667 .266667 rg (| Python, Flask, NumPy, Ollama | ) Tj .121569 .227451 .372549 rg (GitHub) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 529.9626 cm
-q
-BT 1 0 0 1 2 13.65 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (-) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 11 13.65 Tm /F1 9.45 Tf 11.55 TL .33 0 Td (Cut nearest-neighbor search to sub-15ms over 50,000+ 768-dim embeddings, 38x faster than brute force. Built HNSW) Tj T* -0.33 0 Td (and KD-Tree indexes from scratch and benchmarked precision and latency against a brute-force baseline.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 506.0126 cm
-q
-BT 1 0 0 1 2 13.65 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (-) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 11 13.65 Tm /F1 9.45 Tf 11.55 TL .33 0 Td (Built the full local RAG loop: nomic-embed-text embeddings, HNSW retrieval, answers from an Ollama LLM, all behind) Tj T* -0.33 0 Td (Flask REST endpoints \(/insert, /search, /benchmark\). A PCA dashboard plots the semantic clusters in 2D.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 491.4626 cm
-q
-BT 1 0 0 1 0 2.1 Tm 11.55 TL /F2 9.45 Tf .066667 .066667 .066667 rg (AI Portfolio & Recruiter Assistant) Tj /F1 9.45 Tf ( ) Tj .266667 .266667 .266667 rg (| React, Vite, FastAPI, Groq API | ) Tj .121569 .227451 .372549 rg (Live) Tj .266667 .266667 .266667 rg ( | ) Tj .121569 .227451 .372549 rg (GitHub) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 467.8626 cm
-q
-BT 1 0 0 1 2 13.65 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (-) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 11 13.65 Tm /F1 9.45 Tf 11.55 TL .33 0 Td (Streamed answers to recruiter questions in real time through FastAPI and the Groq API \(openai/gpt-oss-20b\). The) Tj T* -0.33 0 Td (prompt is grounded on resume and project data, so the bot sticks to facts.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 443.9126 cm
-q
-BT 1 0 0 1 2 13.65 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (-) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 11 13.65 Tm /F1 9.45 Tf 11.55 TL .33 0 Td (Capped abuse with slowapi rate limits: 20 req/min on chat, 5 req/min on the JD matcher. The JD evaluator returns a) Tj T* -0.33 0 Td (suitability score, missing skills, and interview tips. Frontend on Vercel, backend on Render.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 429.3626 cm
-q
-BT 1 0 0 1 0 2.1 Tm -0.044188 Tw 11.55 TL /F2 9.45 Tf .066667 .066667 .066667 rg (Eve Diagnostic Booking Service) Tj /F1 9.45 Tf ( ) Tj .266667 .266667 .266667 rg (| FastAPI \(Python 3.12\), PostgreSQL 16, Pydantic v2, Docker Compose, Pytest | ) Tj .121569 .227451 .372549 rg (GitHub) Tj T* 0 Tw ET
-Q
-Q
-q
-1 0 0 1 40.01575 394.2126 cm
-q
-BT 1 0 0 1 2 25.2 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (-) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 11 25.2 Tm /F1 9.45 Tf 11.55 TL .33 0 Td (Stopped double-booking and duplicate charges under concurrent requests and webhook retries, using pessimistic row) Tj T* -0.33 0 Td (locking \(SELECT ... FOR UPDATE\) and an idempotency-key ledger with a transactional outbox. Async Pytest suites) Tj T* (reproduce the conflicts; Docker Compose runs the API and database.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 379.6626 cm
-q
-BT 1 0 0 1 0 2.1 Tm 11.55 TL /F2 9.45 Tf .066667 .066667 .066667 rg (AI Meal Tracker) Tj /F1 9.45 Tf ( ) Tj .266667 .266667 .266667 rg (| React, Vite, Claude API \(claude-sonnet-4-5\), Prompt Engineering | ) Tj .121569 .227451 .372549 rg (GitHub) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 356.0626 cm
-q
-BT 1 0 0 1 2 13.65 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (-) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 11 13.65 Tm /F1 9.45 Tf 11.55 TL .33 0 Td (Turned free-text Indian vegetarian meal descriptions into structured JSON macro breakdowns. Prompts encode) Tj T* -0.33 0 Td (home-cooking portion sizes, which avoids generic USDA-style estimates. No backend: the browser calls the API directly.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 341.5126 cm
-q
-BT 1 0 0 1 0 2.1 Tm 11.55 TL /F2 9.45 Tf .066667 .066667 .066667 rg (Autonomous Job-Hunt Pipeline) Tj /F1 9.45 Tf ( ) Tj .266667 .266667 .266667 rg (| Python 3.12, IMAP/SMTP, XeTeX | ) Tj .121569 .227451 .372549 rg (GitHub) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 317.9126 cm
-q
-BT 1 0 0 1 2 13.65 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (-) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 11 13.65 Tm /F1 9.45 Tf 11.55 TL .33 0 Td (Dropped 95%+ of irrelevant postings before any LLM call, using regex filters on title, batch, and location. Survivors get) Tj T* -0.33 0 Td (LLM screening, a tailored XeTeX resume, and an emailed application, all logged in a CSV ledger.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 300.4126 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (EXPERIENCE) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 298.8126 cm
-q
-.6 w
-1 J
-.121569 .227451 .372549 RG
-n 0 0 m 515.2441 0 l S
-Q
-Q
-q
-1 0 0 1 40.01575 284.2626 cm
-q
-BT 1 0 0 1 0 2.1 Tm 11.55 TL /F2 9.45 Tf .066667 .066667 .066667 rg (Software Engineering Intern \(Front-End & Systems\)) Tj /F1 9.45 Tf ( ) Tj .266667 .266667 .266667 rg (| Craftedge Academy | Remote / Bhopal | Oct 2025 - Apr 2026) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 260.6626 cm
-q
-BT 1 0 0 1 2 13.65 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (-) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 11 13.65 Tm /F1 9.45 Tf 11.55 TL .33 0 Td (Cut initial page load latency 28% on client-facing platforms with 1,000+ active learners. The fixes: React code-splitting,) Tj T* -0.33 0 Td (lazy-loading, and asset minification. Mobile layout shifts are gone too.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 236.7126 cm
-q
-BT 1 0 0 1 2 13.65 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (-) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 11 13.65 Tm /F1 9.45 Tf 11.55 TL .33 0 Td -0.096361 Tw (Reduced redundant network requests 35%, with zero regressions across releases, by adding centralized client-side state) Tj T* 0 Tw -0.33 0 Td (and debounced REST queries.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 224.3126 cm
-q
-BT 1 0 0 1 2 2.1 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (-) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 11 2.1 Tm /F1 9.45 Tf 11.55 TL .33 0 Td (Shipped modular, responsive React components that passed 100% of QA verification.) Tj T* -0.33 0 Td ET
-Q
-Q
-q
-1 0 0 1 40.01575 206.8126 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (EDUCATION) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 205.2126 cm
-q
-.6 w
-1 J
-.121569 .227451 .372549 RG
-n 0 0 m 515.2441 0 l S
-Q
-Q
-q
-1 0 0 1 40.01575 179.1126 cm
-q
-BT 1 0 0 1 0 13.65 Tm 11.55 TL /F2 9.45 Tf .066667 .066667 .066667 rg (Vellore Institute of Technology \(VIT Bhopal\)) Tj /F1 9.45 Tf ( ) Tj .266667 .266667 .266667 rg (| B.Tech, Computer Science and Engineering \(AI/ML\) | CGPA: 8.70 | Aug) Tj T* (2023 - May 2027) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 155.5126 cm
-q
-BT 1 0 0 1 0 13.65 Tm 11.55 TL /F1 9.45 Tf .066667 .066667 .066667 rg (Coursework: Data Structures & Algorithms, Machine Learning, Deep Learning, NLP, DBMS, Operating Systems, Computer) Tj T* (Networks) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 138.0126 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (CERTIFICATIONS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 136.4126 cm
-q
-.6 w
-1 J
-.121569 .227451 .372549 RG
-n 0 0 m 515.2441 0 l S
-Q
-Q
-q
-1 0 0 1 40.01575 123.3626 cm
-q
-BT 1 0 0 1 2 2.1 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (-) Tj ET
-BT 1 0 0 1 11 2.1 Tm .33 0 Td 11.55 TL /F2 9.45 Tf .066667 .066667 .066667 rg (CS50's Introduction to Artificial Intelligence with Python) Tj /F1 9.45 Tf (, Harvard University \(online\) | Oct 2026 | ) Tj .121569 .227451 .372549 rg (Verify: 3e7e245a) Tj T* -0.33 0 Td ET
-Q
-Q
-q
-1 0 0 1 40.01575 110.9626 cm
-q
-BT 1 0 0 1 2 2.1 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (-) Tj ET
-BT 1 0 0 1 11 2.1 Tm .33 0 Td 11.55 TL /F2 9.45 Tf .066667 .066667 .066667 rg (Oracle Certified Foundations Associate, Agentic AI) Tj /F1 9.45 Tf (, Oracle University | Sept 2026 | ) Tj .121569 .227451 .372549 rg (Verify: 103546830AAI26OFA) Tj T* -0.33 0 Td ET
-Q
-Q
-q
-1 0 0 1 40.01575 98.5626 cm
-q
-BT 1 0 0 1 2 2.1 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (-) Tj ET
-BT 1 0 0 1 11 2.1 Tm .33 0 Td 11.55 TL /F2 9.45 Tf .066667 .066667 .066667 rg (Applied Machine Learning in Python) Tj /F1 9.45 Tf (, University of Michigan \(Coursera\) | Jan 2026 | ) Tj .121569 .227451 .372549 rg (Verify: G1Q6ZYPKPWP4) Tj T* -0.33 0 Td ET
-Q
-Q
-q
-1 0 0 1 40.01575 81.0626 cm
-q
-.121569 .227451 .372549 rg
-BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (ACHIEVEMENTS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 40.01575 79.4626 cm
-q
-.6 w
-1 J
-.121569 .227451 .372549 RG
-n 0 0 m 515.2441 0 l S
-Q
-Q
-q
-1 0 0 1 40.01575 66.4126 cm
-q
-BT 1 0 0 1 2 2.1 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (-) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 11 2.1 Tm /F1 9.45 Tf 11.55 TL .33 0 Td (Ranked top 3 in the district among 1,200+ students in a Mathematics Olympiad.) Tj T* -0.33 0 Td ET
-Q
-Q
-q
-1 0 0 1 40.01575 54.0126 cm
-q
-BT 1 0 0 1 2 2.1 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (-) Tj ET
-.066667 .066667 .066667 rg
-BT 1 0 0 1 11 2.1 Tm /F1 9.45 Tf 11.55 TL .33 0 Td (Ranked top 5 among 7,000+ students in a Mathematics Olympiad.) Tj T* -0.33 0 Td ET
-Q
-Q
-q
-1 0 0 1 40.01575 30.0626 cm
-q
-BT 1 0 0 1 2 13.65 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (-) Tj ET
-BT 1 0 0 1 11 13.65 Tm .33 0 Td 11.55 TL /F1 9.45 Tf .066667 .066667 .066667 rg (Solved 250+ algorithmic problems on LeetCode, GeeksforGeeks, and HackerRank \(DP, graphs, trees, two pointers\).) Tj T* -0.33 0 Td (Solutions: ) Tj .121569 .227451 .372549 rg (GitHub) Tj .066667 .066667 .066667 rg (.) Tj T* ET
-Q
-Q
- 
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 
+  14 0 R 15 0 R 16 0 R 17 0 R 18 0 R ] /Contents 23 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 22 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
 
-endstream
+>> /Type /Page
+>>
 endobj
 20 0 obj
 <<
-/F1 21 0 R
-/F2 22 0 R
+/PageMode /UseNone /Pages 22 0 R /Type /Catalog
 >>
 endobj
 21 0 obj
 <<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
+/Author (Parth Mishra) /CreationDate (D:20261231015228+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261231015228+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Parth Mishra - AI Engineer Resume) /Trapped /False
 >>
 endobj
 22 0 obj
 <<
-/BaseFont /Helvetica-Bold
-/Encoding /WinAnsiEncoding
-/Name /F2
-/Subtype /Type1
-/Type /Font
+/Count 1 /Kids [ 19 0 R ] /Type /Pages
 >>
 endobj
+23 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 4150
+>>
+stream
+Gb!;g>Bedl&q801W2Ed2K4IOr0%lT-(u';N-AWp/Hi2;_%4IOlRVp6#3Vi2Le`%d"0IF%\a-3#,5aUp(\pX0NFiO[os4[<V56a(b_ss-([KGP=fJTu>j$%S*DuOukYF_iGU![o*B!^%+2t2Q9eaZE;*e)8b)][,Z9MgF_N.X3"[qKa$TqUjCdqm`='CUta3#]4qisQ^r]SfYa/W@H[ptoK7Ig1W&J:I"qe?#+hNBm5MF\KuTM/B/!>)hf^&DJpFRU1n^R5L<V12Y'TlRae2VbqMP0WPZ'XgN*kE7F;A2jo@+k7YMFE1+s>![l4,j[fHe5efO6G+(moca$@mC+K1pBm7_VYTK4F7\\N"-8)O2QFr=6L6buo;Eq113'*IcPXQ>N,sfUKmd$)bO9q"2()[@3Z:c6q6>4%3Y%=AJRr/V&Ne7]=#'qHi'U(;?c/VXF-#9o'cEFRAKotVXGb]k;ipYBIgNl0gk_OD_mQ@@t4lSn=Em'(h+c25sjB.=U'_30Vil1cfW:1?=bee1f:\5>3eF=a#lS7S"bS+QD`!lFsM[UPET(sSg>40%bgp*odXm_R`^=.$YVe!<XkB^Ob%1ZJYA@+@X]T7\2Hh@2]o%hbtVR)hr%L]prq<5Jdo/DMT3<n*8RSLc&j,XJY*@"c`H/o&.c)DN9=`VL3@a;iD7E1KH#q+l&qfCtG?+<073?Ig2hL`o@J1"J'As*<X7UIp'!F(.c+^DfS*_(_/R)79NkqHBdcD3]Foc=t*EBb+WXg"RNASf3tLC(\d_,Q:/PV60oZ\QY;J-s$RMo<r<jGCW.'V"(i6JR_,m9pNENhK;&9QKSh^S7W<n3p"ZKo<d0fF6joVV([#A_M=VBd18Ei+R\H!1er)!hk8'"kfDWY[Cn:?n*G?93RPoG:YMcj1LbiKW[/.-`5RK8\Vm,n:a0N!ZWCX1+j4t%o\Q6ilYM!@Z^f*4K%%XbP$@MUQ2sWMlU0^h$<DX?GGsro@Q+d-2XTbCq\[TNP#o\STTNG+Aqc61<\(RlFgM!aeOnTT$quZXoasVNd8>IdgY'CldanK]WJtoRI]?H"jh,[C8BuU-?m9a^/o7^P$cRcG0%@;6M0OMS4iBBna/Ap=Ni6KC7dj3VAp6P<u!u]N,_R>j_s@I'oZ%YqcPOs!12R8'o4tFo*c`'nUq.7<+_U^IroarLcG#9IET_,f8LDBKIEp2kN;!fb55FphbK09jI@:,.6*57"N"]l.40>:Lp>=)W1[8S.F!.'a294;i.ndMAjeUfZ<,A4rM"Vp;B=9H/h]4p.an_gMjV)XT[s=*<e6E4Nqn9"k^H5P=%[raFhMbu(47l-nA4!j^uH+h$%`fFng.UNC74i9rM"]or8Ulu#!n59'ZQgNcC6$nM$6O>;X!6*0sEd0CCP#^;phZO76C2YCc:<oYM-&o%BEFGA5q52^Um6bL/nUq#>>#8.T"N5rJ;)CC/O1/k91&]#YdQC5B5rZLm4ELQ0he;gM4C^K$L/Wn4eKTCDh-SUPPPZN)tlYE.nM+_d=5?6/P*2n\"-n=drG0/Y@aF_pS-g[klm!c7[Z_ek\SE[uU.#bA"Y:a5JjcZNT(fET(GnY<=N,6D+;.'F"/N<WbM[U]J5I_fb9s@+Vkr$[9m'IB_dMHcbI"o,g$5*r:`pEKO&jg:,ekD$=R)J\'Daq9;*c$p>D%F;R6Lm<c1p,D]s>\ghs<9Va*aQpB_rL`:+ZQ;a;lR9G>Vg)i???@h6?.DdLMTCrI<(4[^dD#o>s[uYD;VJ3p#oa!_k:YXn^!@-$m&n0P=+65l<b/']+M$/>Gi!PcidS,CC2()&>+Di5l6c=W1MQsDqMc:RR(,LH#RFL#-+4SVP[nj-;np6sY-rD:>PZ.!'&eq8a!DaF]=)pu561,ENjd;n6$^raTF\;_`<h9j9mqA"m\1b4;IFDH?g+F&@_N/#)H=5asV"5&UfCfd_bne?EB<Tm%X]>c$SrHI:1rVI<!<\4_E4QhN(JV2i/!BQm0X^&7.oK6+[snedeJdjn<PK^_s"(,_Zlu<f7uP+.7-5@GY[TsI%M=]7U6DADVFZJ$<[huRF1Hm-1P-*-Ohe+bJU0tOG(V5aZsDPe=5mJZf*#;m_5/X(=bNHb"!C'.);Vq__.aU7\_lLSqpjG0`'T0'J.-ugJm+(]7="O2/^nQ5f+&U*&Tg!5`PQPL6OF30I&SMM'MPa>er%p1Omm<JT86`]m2g8,1GJ"&e7iEZ.J.0CVA:@e.@2B/aE`mM-k#8eYct'i3%.f:ihAT04[ca_K&WK$997S=Geu49pEb[E7?6kMKSb8\0`",3E%*,g=-R'/.]].l6@cI+P+kimUB8+pH[+ld`^=&,@OCm5@$>HBqW*!t4'<(U8g]L;U.UC(AVs7p5#?-fE.f`.Su(kG;%3C.o.uQj4,T%9ch)AA,K;#jK56Fg=;^"D46[@.X*MpI4rD&p;E(f1?2iYcXcaOS>Z^V+'RJWm32g:aI`*/MhdHrV8R%.9cJ0nb\o)sm#K7_c$P]k<Llc'J,@N>>?U:@=FI\^['YI?\c.Yf'P]dRQ*19Mi'FLQ[gm:F^,d`\$,?at29Xn0lDQ9[YTBVWV5Te2<(YL<`)GdAUldb0#:NtRCL/dB-YdHRVqMMdBqQ:P.Cqd?XG&d*9D%goD%q*Bb-lWs6TcZT$pk"?''D#MdIcM6'W_rpl@Emq:<8JY98?]6'6`4r`^FrBfP03\_QUH#Jh%uN'h#^dI#gfEB41$)BC6+Ta59*l0Nf^0T@9(!'/!.2&>L\S7Ii(d'$."R!iSM4q-#n&m3&oKi:Tre`-BphO*>ZRtD\FKh-S\UV8RGu5DSVNTmd&d:'9&B8ST1b)V8/7FZeI_rW14mnIQHVLKXM_A`PPluh!eB>K+nodZAAqgjS8G6=Sqc<*I/;I(5a"SR*rH$E"HLNB$kY6a'7)W+eI:bm/D4]*VI!FSaQIpD6rq7g58YS2-V`hbVcs;*iI(r,*>ctepD0s'Z_<:VAXN0T^B(9,:0)BecuYu_)9*(@lZ.YcqYm8Xma`4;n$tSo_!kJqQa+<e?B],0Au&Y8!n'@+>=n5(auucNDZC6Z1d%8[%A#l9k8k[D5;B[NXPB/0kJ(Z"PSR1!!\deW#0m?%-(1Z[s>QB5&-usmd5;VCDV8&_,j96Fh0Z"1.@/t6Q9]06VODn["(311@"jMlU]c;[5ldWCU_TO2\1%@[@lUaF.<hOX`VVkh&$#N%6]ACgMY`;*!$M@/GaX&eJ[a['ob?:P*j>44I?Bc/gXf\KlOi"&YakC+SF*F(m<d1HiXTuDlG8XKW^k9@fFnW#%umr<7$%pO4[@kR9mAFQ;LK`WLRbLFj#'1I81#867fcS+$EIB3**A]OCnXkl,QPGgq1;SCB:JB54/&qG]#IBd`BblV#Ad^6ZM/p4slusbA=^MrUiO>?6!:NkT-=d8@%E6Zq%5-gYM:_Q]AM%,AaP-bcf@!i0DU`Yl0$WQ.n,7f!0)Z;`Q?$:rODr%^%$sWAk(:Hek7tDbXURm:]!G+Yi1j%.-?cDZP:?@+UmmVrXu7T3(t7?99$LH='ejB6V!7\hLk4=lVt[=$36le_\hW>@e%dQ:H/1UN,b(=*XDph+ntU]^^'ug8UB-IPJptM+\edpca2s>jGaSaNbS$&X_9C6DpM!@f-cJMP>'e]j59(Fjp5>aZCi%;M:b<MhJMuf'Zm0Unl!3/t=QO6^9U?;fgWCn7UML.p)-r(5!3S%bKFQe8RmrEcE^tRP"XV9XS2RF3FeTWHb>:dr4172#C$b*iQtWMcA?-^KqrGZc&fRLN$3Va]DB+R)0ua-YHPeh5nsu1@:*g/GX1M4L[Q)s7cE[\)HLYm6HppS[(k[LLKSq7BcTf46U#<5JMd&ZX0*l78MO#8,etujKOh:8=F(F79)aPgQ(;RP0q*Y7(!_6@'MuSC!a<9]Ck,]]q)'FHbq&LW=]Khd5"Ha(8)0I(uC-)BRP$pp/#Mdem>uBegoOZYj+hhG/\a*0EriJC_V&3CYO/76-h$NG#q0uVP9auPDI8P7!+3?ZU7Z5#;oL+h5&$=C0aI*3R<SbZ#e3/'c+@V;\R.Yh'<u6SuLu=[&@WJH%&ij7/uEpk!>BTqL-"?a372I:esKi:+5S'F#s?r<3\5.@]qa<rFBF-@A*mDrX[fXo[s~>endstream
+endobj
 xref
-0 23
+0 24
 0000000000 65535 f 
-0000000015 00000 n 
-0000000054 00000 n 
-0000000113 00000 n 
-0000000162 00000 n 
-0000000468 00000 n 
-0000000684 00000 n 
-0000000885 00000 n 
-0000001101 00000 n 
-0000001303 00000 n 
-0000001526 00000 n 
-0000001743 00000 n 
-0000001964 00000 n 
-0000002197 00000 n 
-0000002423 00000 n 
-0000002643 00000 n 
-0000002916 00000 n 
-0000003230 00000 n 
-0000003476 00000 n 
-0000003693 00000 n 
-0000016998 00000 n 
-0000017042 00000 n 
-0000017150 00000 n 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000505 00000 n 
+0000000696 00000 n 
+0000000881 00000 n 
+0000001060 00000 n 
+0000001244 00000 n 
+0000001452 00000 n 
+0000001655 00000 n 
+0000001856 00000 n 
+0000002047 00000 n 
+0000002247 00000 n 
+0000002450 00000 n 
+0000002669 00000 n 
+0000002951 00000 n 
+0000003172 00000 n 
+0000003372 00000 n 
+0000003692 00000 n 
+0000003762 00000 n 
+0000004062 00000 n 
+0000004123 00000 n 
 trailer
 <<
-/Size 23
-/Root 3 0 R
-/Info 1 0 R
+/ID 
+[<d476cc980dc24d13cc5a887c0197bc20><d476cc980dc24d13cc5a887c0197bc20>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 21 0 R
+/Root 20 0 R
+/Size 24
 >>
 startxref
-17263
+8365
 %%EOF
